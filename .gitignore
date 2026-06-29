@@ -1,6 +1,9 @@
 # Build artifacts (regenerate with app/build.sh)
 app/build/
 
+# Release packages (regenerate with app/build.sh + packaging)
+dist/
+
 # macOS
 .DS_Store
 
