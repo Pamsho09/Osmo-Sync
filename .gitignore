@@ -1,0 +1,8 @@
+# Build artifacts (regenerate with app/build.sh)
+app/build/
+
+# macOS
+.DS_Store
+
+# Copied media (date folders accidentally created at project root)
+/20[0-9][0-9]-[0-9][0-9]-[0-9][0-9]/
